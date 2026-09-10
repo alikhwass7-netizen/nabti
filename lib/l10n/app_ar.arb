@@ -1,0 +1,102 @@
+{
+  "@@locale": "ar",
+  "appTitle": "نبتي | Nabti",
+  "catalog": "دليل النباتات",
+  "myGarden": "حديقتي",
+  "settings": "الإعدادات",
+  "searchPlaceholder": "ابحث بالاسم العربي، الإنجليزي أو العلمي...",
+  "allCategories": "الكل",
+  "catLowLight": "قليل الإضاءة",
+  "catBeginners": "سهل للمبتدئين",
+  "catPetFriendly": "آمن للحيوانات",
+  "catSucculents": "عصاريات وصبار",
+  "catAirPurifying": "منقي للهواء",
+  "emptyCatalogTitle": "لم نعثر على نتائج",
+  "emptyCatalogDesc": "جرّب البحث بكلمات مختلفة أو تغيير تصنيف الفلتر",
+  "wateringSchedule": "جدول الري",
+  "everyNDays": "كل {days} أيام",
+  "@everyNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "lightRequirement": "شدة الإضاءة",
+  "soilAndHumidity": "التربة والرطوبة",
+  "proTip": "نصيحة الخبير",
+  "petFriendly": "آمن للحيوانات الأليفة",
+  "toxicToPets": "سام للحيوانات الأليفة",
+  "addToGarden": "أضف إلى نباتاتي",
+  "removeFromGarden": "إزالة من نباتاتي",
+  "inYourGarden": "في حديقتك",
+  "plantAddedSuccess": "تمت إضافة النبتة إلى حديقتك بنجاح 🌱",
+  "plantRemovedSuccess": "تمت إزالة النبتة من حديقتك",
+  "emptyGardenTitle": "حديقتك فارغة حالياً",
+  "emptyGardenDesc": "استكشف الدليل وأضف نباتات منزلك لمتابعة ريها والاعتناء بها باحترافية",
+  "exploreCatalog": "استكشف دليل النباتات",
+  "needsWaterToday": "تحتاج للري اليوم 💧",
+  "wateredRecently": "رويت مؤخراً ✨",
+  "overdueWatering": "متأخرة عن موعد الري! ⚠️",
+  "waterNow": "تم الري الآن",
+  "lastWatered": "آخر ري: {date}",
+  "@lastWatered": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "nextWatering": "الري القادم: {date}",
+  "@nextWatering": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "daysLeft": "متبقٍ {days} أيام",
+  "@daysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "oneDayLeft": "متبقٍ يوم واحد",
+  "today": "اليوم",
+  "yesterday": "أمس",
+  "daysAgo": "منذ {days} أيام",
+  "@daysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "wateringRecorded": "تم تسجيل ري {name} بنجاح! 💧",
+  "@wateringRecorded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "appearance": "المظهر والسمة",
+  "themeSystem": "حسب نظام الجهاز",
+  "themeLight": "المظهر النهاري (فاتح)",
+  "themeDark": "المظهر الليلي (داكن)",
+  "language": "لغة التطبيق",
+  "arabic": "العربية (Arabic)",
+  "english": "الإنجليزية (English)",
+  "offlineStorage": "التخزين الداخلي فائق السرعة",
+  "offlineStorageDesc": "بياناتك ونباتاتك مخزنة محلياً بالكامل عبر Hive CE بدون اتصال بالإنترنت مع خصوصية تامة.",
+  "aboutApp": "عن نبتي",
+  "appVersion": "الإصدار 1.0.0 (إنتاجي جاهز للمتاجر)",
+  "privacyPolicy": "سياسة الخصوصية والأمان",
+  "privacyDesc": "نبتي يحترم خصوصيتك كلياً؛ التطبيق لا يطلب أي أذونات حساسة (Zero Sensitive Permissions) ويعمل أوفلاين 100%.",
+  "zeroPermissionsBadge": "صفر أذونات حساسة (Zero Permissions)",
+  "retry": "إعادة المحاولة",
+  "generalError": "حدث خطأ غير متوقع",
+  "scientificNameLabel": "الاسم العلمي"
+}

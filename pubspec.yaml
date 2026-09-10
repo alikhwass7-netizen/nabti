@@ -1,0 +1,54 @@
+name: nabti
+description: "نبتي | Nabti - تطبيق دليل العناية بنباتات الظل والمنزل"
+publish_to: 'none'
+version: 1.0.3+3
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  get_it: ^7.7.0
+  hive_ce: 2.19.3
+  hive_ce_flutter: ^2.3.4
+  intl: ^0.20.2
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/data/plants.json
+    - assets/icons/app_icon.png
+    - assets/icons/splash_icon.png
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  adaptive_icon_background: "#1B4D3E"
+  adaptive_icon_foreground: "assets/icons/app_icon.png"
+
+flutter_native_splash:
+  color: "#F7FBF8"
+  color_dark: "#0F1713"
+  image: "assets/icons/splash_icon.png"
+  image_dark: "assets/icons/splash_icon.png"
+  android_12:
+    color: "#F7FBF8"
+    color_dark: "#0F1713"
+    image: "assets/icons/splash_icon.png"
+    image_dark: "assets/icons/splash_icon.png"

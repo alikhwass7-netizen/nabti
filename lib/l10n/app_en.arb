@@ -1,0 +1,102 @@
+{
+  "@@locale": "en",
+  "appTitle": "Nabti | نبتي",
+  "catalog": "Plant Catalog",
+  "myGarden": "My Garden",
+  "settings": "Settings",
+  "searchPlaceholder": "Search by Arabic, English or scientific name...",
+  "allCategories": "All",
+  "catLowLight": "Low Light",
+  "catBeginners": "For Beginners",
+  "catPetFriendly": "Pet Friendly",
+  "catSucculents": "Succulents & Cacti",
+  "catAirPurifying": "Air Purifying",
+  "emptyCatalogTitle": "No Plants Found",
+  "emptyCatalogDesc": "Try searching with different keywords or changing the filter category",
+  "wateringSchedule": "Watering Schedule",
+  "everyNDays": "Every {days} days",
+  "@everyNDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "lightRequirement": "Light Requirement",
+  "soilAndHumidity": "Soil & Humidity",
+  "proTip": "Pro Tip",
+  "petFriendly": "Pet Friendly",
+  "toxicToPets": "Toxic to Pets",
+  "addToGarden": "Add to My Garden",
+  "removeFromGarden": "Remove from My Garden",
+  "inYourGarden": "In Your Garden",
+  "plantAddedSuccess": "Plant added to your garden successfully 🌱",
+  "plantRemovedSuccess": "Plant removed from your garden",
+  "emptyGardenTitle": "Your Garden is Empty",
+  "emptyGardenDesc": "Explore the catalog and add your indoor plants to easily track and care for them",
+  "exploreCatalog": "Explore Catalog",
+  "needsWaterToday": "Needs water today 💧",
+  "wateredRecently": "Watered recently ✨",
+  "overdueWatering": "Watering overdue! ⚠️",
+  "waterNow": "Watered Now",
+  "lastWatered": "Last watered: {date}",
+  "@lastWatered": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "nextWatering": "Next watering: {date}",
+  "@nextWatering": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "daysLeft": "{days} days left",
+  "@daysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "oneDayLeft": "1 day left",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "daysAgo": "{days} days ago",
+  "@daysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "wateringRecorded": "Watering recorded for {name}! 💧",
+  "@wateringRecorded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "appearance": "Appearance & Theme",
+  "themeSystem": "System Default",
+  "themeLight": "Light Theme",
+  "themeDark": "Dark Theme",
+  "language": "App Language",
+  "arabic": "Arabic (العربية)",
+  "english": "English (الإنجليزية)",
+  "offlineStorage": "High-Speed Offline Storage",
+  "offlineStorageDesc": "Your plants and records are securely stored locally via Hive CE without internet or tracking.",
+  "aboutApp": "About Nabti",
+  "appVersion": "Version 1.0.0 (Production Store Ready)",
+  "privacyPolicy": "Privacy & Security Policy",
+  "privacyDesc": "Nabti fully respects your privacy; the app requires zero sensitive permissions and works 100% offline.",
+  "zeroPermissionsBadge": "Zero Sensitive Permissions",
+  "retry": "Retry",
+  "generalError": "An unexpected error occurred",
+  "scientificNameLabel": "Scientific Name"
+}
