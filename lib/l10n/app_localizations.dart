@@ -679,6 +679,312 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'لا توجد ملاحظات مسجلة لهذه النبتة بعد'**
   String get noNotesYet;
+
+  /// No description provided for @plantComparison.
+  ///
+  /// In ar, this message translates to:
+  /// **'مقارنة النباتات'**
+  String get plantComparison;
+
+  /// No description provided for @plantComparisonDesc.
+  ///
+  /// In ar, this message translates to:
+  /// **'قارن بين نبتتين جنباً إلى جنب في جدول مفصل'**
+  String get plantComparisonDesc;
+
+  /// No description provided for @selectPlantA.
+  ///
+  /// In ar, this message translates to:
+  /// **'النبتة الأولى'**
+  String get selectPlantA;
+
+  /// No description provided for @selectPlantB.
+  ///
+  /// In ar, this message translates to:
+  /// **'النبتة الثانية'**
+  String get selectPlantB;
+
+  /// No description provided for @waterIntervalRow.
+  ///
+  /// In ar, this message translates to:
+  /// **'دورة الري'**
+  String get waterIntervalRow;
+
+  /// No description provided for @lightLevelRow.
+  ///
+  /// In ar, this message translates to:
+  /// **'مستوى الإضاءة'**
+  String get lightLevelRow;
+
+  /// No description provided for @petSafeRow.
+  ///
+  /// In ar, this message translates to:
+  /// **'أمان الحيوانات والأطفال'**
+  String get petSafeRow;
+
+  /// No description provided for @difficultyRow.
+  ///
+  /// In ar, this message translates to:
+  /// **'سهولة العناية'**
+  String get difficultyRow;
+
+  /// No description provided for @humidityRow.
+  ///
+  /// In ar, this message translates to:
+  /// **'الرطوبة المطلوبة'**
+  String get humidityRow;
+
+  /// No description provided for @daysUnit.
+  ///
+  /// In ar, this message translates to:
+  /// **'أيام'**
+  String get daysUnit;
+
+  /// No description provided for @verdictTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'خلاصة المقارنة الذكية'**
+  String get verdictTitle;
+
+  /// No description provided for @soilMix.
+  ///
+  /// In ar, this message translates to:
+  /// **'حاسبة خلطات التربة'**
+  String get soilMix;
+
+  /// No description provided for @soilMixDesc.
+  ///
+  /// In ar, this message translates to:
+  /// **'احسب النسب المثالية للبيتموس والبيرلايت واللحاء حسب نوع النبتة'**
+  String get soilMixDesc;
+
+  /// No description provided for @plantTypeLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'نوع النبتة'**
+  String get plantTypeLabel;
+
+  /// No description provided for @typeAroids.
+  ///
+  /// In ar, this message translates to:
+  /// **'نباتات مدارية (مونستيرا / فيلوديندرون)'**
+  String get typeAroids;
+
+  /// No description provided for @typeSucculents.
+  ///
+  /// In ar, this message translates to:
+  /// **'صباريات وعُصاريات'**
+  String get typeSucculents;
+
+  /// No description provided for @typeFerns.
+  ///
+  /// In ar, this message translates to:
+  /// **'سرخسيات ونباتات محبة للرطوبة'**
+  String get typeFerns;
+
+  /// No description provided for @typeStandard.
+  ///
+  /// In ar, this message translates to:
+  /// **'نباتات منزلية عامة'**
+  String get typeStandard;
+
+  /// No description provided for @potVolumeLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'قطر حوض الزراعة'**
+  String get potVolumeLabel;
+
+  /// No description provided for @recipeTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'مكونات الخلطة المقترحة'**
+  String get recipeTitle;
+
+  /// No description provided for @peatRatio.
+  ///
+  /// In ar, this message translates to:
+  /// **'بيتموس / كوكوبيت (للاحتفاظ بالرطوبة)'**
+  String get peatRatio;
+
+  /// No description provided for @perliteRatio.
+  ///
+  /// In ar, this message translates to:
+  /// **'بيرلايت (لتصريف المياه وتهوية الجذور)'**
+  String get perliteRatio;
+
+  /// No description provided for @barkRatio.
+  ///
+  /// In ar, this message translates to:
+  /// **'لحاء خشب/أوركيد (فجوات هوائية ضد العفن)'**
+  String get barkRatio;
+
+  /// No description provided for @compostRatio.
+  ///
+  /// In ar, this message translates to:
+  /// **'سماد عضوي خفيف (تغذية متوازنة)'**
+  String get compostRatio;
+
+  /// No description provided for @soilTipsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'إرشادات الزراعة وتغيير الأصيص'**
+  String get soilTipsTitle;
+
+  /// No description provided for @lightGuide.
+  ///
+  /// In ar, this message translates to:
+  /// **'دليل ومحاكي شدة الإضاءة'**
+  String get lightGuide;
+
+  /// No description provided for @lightGuideDesc.
+  ///
+  /// In ar, this message translates to:
+  /// **'حدد اتجاه النافذة والمسافة لمعرفة مستوى الإضاءة والنباتات المناسبة'**
+  String get lightGuideDesc;
+
+  /// No description provided for @windowDirection.
+  ///
+  /// In ar, this message translates to:
+  /// **'اتجاه النافذة'**
+  String get windowDirection;
+
+  /// No description provided for @dirNorth.
+  ///
+  /// In ar, this message translates to:
+  /// **'شمالية (إضاءة هادئة غير مباشرة)'**
+  String get dirNorth;
+
+  /// No description provided for @dirSouth.
+  ///
+  /// In ar, this message translates to:
+  /// **'جنوبية (إضاءة ساطعة قوية طوال اليوم)'**
+  String get dirSouth;
+
+  /// No description provided for @dirEast.
+  ///
+  /// In ar, this message translates to:
+  /// **'شرقية (شمس صباحية لطيفة)'**
+  String get dirEast;
+
+  /// No description provided for @dirWest.
+  ///
+  /// In ar, this message translates to:
+  /// **'غربية (شمس مسائية دافئة وساطعة)'**
+  String get dirWest;
+
+  /// No description provided for @distanceFromWindow.
+  ///
+  /// In ar, this message translates to:
+  /// **'المسافة من النافذة'**
+  String get distanceFromWindow;
+
+  /// No description provided for @distOnSill.
+  ///
+  /// In ar, this message translates to:
+  /// **'على حافة النافذة مباشرة (0 متر)'**
+  String get distOnSill;
+
+  /// No description provided for @dist1Meter.
+  ///
+  /// In ar, this message translates to:
+  /// **'مسافة 1 متر عن النافذة'**
+  String get dist1Meter;
+
+  /// No description provided for @dist2Meters.
+  ///
+  /// In ar, this message translates to:
+  /// **'مسافة 2 متر عن النافذة'**
+  String get dist2Meters;
+
+  /// No description provided for @dist3Meters.
+  ///
+  /// In ar, this message translates to:
+  /// **'أكثر من 3 أمتار (عمق الغرفة)'**
+  String get dist3Meters;
+
+  /// No description provided for @curtainFilter.
+  ///
+  /// In ar, this message translates to:
+  /// **'وجود ستائر خفيفة مهدئة للضوء'**
+  String get curtainFilter;
+
+  /// No description provided for @estimatedLux.
+  ///
+  /// In ar, this message translates to:
+  /// **'الشدة التقديرية للإضاءة:'**
+  String get estimatedLux;
+
+  /// No description provided for @recommendedPlantsForSpot.
+  ///
+  /// In ar, this message translates to:
+  /// **'نباتات تزدهر في هذا الموقع:'**
+  String get recommendedPlantsForSpot;
+
+  /// No description provided for @careCalendar.
+  ///
+  /// In ar, this message translates to:
+  /// **'التقويم الموسمي للعناية'**
+  String get careCalendar;
+
+  /// No description provided for @careCalendarDesc.
+  ///
+  /// In ar, this message translates to:
+  /// **'دليل موسمي وشهري للتسميد، التقليم، وتغيير الأحواض'**
+  String get careCalendarDesc;
+
+  /// No description provided for @springSeasonTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'موسم الربيع (مرحلة الانطلاق والنمو)'**
+  String get springSeasonTitle;
+
+  /// No description provided for @summerSeasonTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'موسم الصيف (الري المكثف والحماية)'**
+  String get summerSeasonTitle;
+
+  /// No description provided for @autumnSeasonTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'موسم الخريف (التهيئة والاستقرار)'**
+  String get autumnSeasonTitle;
+
+  /// No description provided for @winterSeasonTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'موسم الشتاء (فترة السكون والراحة)'**
+  String get winterSeasonTitle;
+
+  /// No description provided for @exportReport.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصدير تقرير الحديقة'**
+  String get exportReport;
+
+  /// No description provided for @reportTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقرير حديقتي - نبتي'**
+  String get reportTitle;
+
+  /// No description provided for @reportSummary.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملخص الحديقة ومواعيد الري القادمة'**
+  String get reportSummary;
+
+  /// No description provided for @copyReport.
+  ///
+  /// In ar, this message translates to:
+  /// **'نسخ التقرير للحافظة'**
+  String get copyReport;
+
+  /// No description provided for @reportCopied.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم نسخ التقرير بنجاح إلى الحافظة'**
+  String get reportCopied;
 }
 
 class _AppLocalizationsDelegate

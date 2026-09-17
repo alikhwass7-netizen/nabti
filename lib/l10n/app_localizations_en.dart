@@ -322,4 +322,161 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get noNotesYet => 'No notes recorded for this plant yet';
+
+  @override
+  String get plantComparison => 'Plant Comparison';
+
+  @override
+  String get plantComparisonDesc =>
+      'Compare two plants side-by-side in a detailed chart';
+
+  @override
+  String get selectPlantA => 'First Plant (A)';
+
+  @override
+  String get selectPlantB => 'Second Plant (B)';
+
+  @override
+  String get waterIntervalRow => 'Watering Cycle';
+
+  @override
+  String get lightLevelRow => 'Light Requirement';
+
+  @override
+  String get petSafeRow => 'Pet & Child Safe';
+
+  @override
+  String get difficultyRow => 'Care Difficulty';
+
+  @override
+  String get humidityRow => 'Humidity Needed';
+
+  @override
+  String get daysUnit => 'days';
+
+  @override
+  String get verdictTitle => 'Smart Comparison Verdict';
+
+  @override
+  String get soilMix => 'Soil Mix Calculator';
+
+  @override
+  String get soilMixDesc =>
+      'Calculate optimal ratios of peat, perlite, and bark by plant type';
+
+  @override
+  String get plantTypeLabel => 'Plant Category';
+
+  @override
+  String get typeAroids => 'Tropical Aroids (Monstera, Philodendron)';
+
+  @override
+  String get typeSucculents => 'Succulents & Cacti';
+
+  @override
+  String get typeFerns => 'Ferns & High-Moisture Foliage';
+
+  @override
+  String get typeStandard => 'Standard Houseplants';
+
+  @override
+  String get potVolumeLabel => 'Pot Diameter';
+
+  @override
+  String get recipeTitle => 'Recommended Recipe Breakdown';
+
+  @override
+  String get peatRatio => 'Peat Moss / Coco Coir (Moisture retention)';
+
+  @override
+  String get perliteRatio => 'Perlite (Drainage & Aeration)';
+
+  @override
+  String get barkRatio => 'Orchid Bark (Anti-rot aeration pockets)';
+
+  @override
+  String get compostRatio => 'Worm Castings / Compost (Balanced nutrition)';
+
+  @override
+  String get soilTipsTitle => 'Repotting & Soil Care Tips';
+
+  @override
+  String get lightGuide => 'Light & Lux Estimator';
+
+  @override
+  String get lightGuideDesc =>
+      'Simulate lux and lighting conditions by window direction & distance';
+
+  @override
+  String get windowDirection => 'Window Direction';
+
+  @override
+  String get dirNorth => 'North (Gentle, indirect ambient light)';
+
+  @override
+  String get dirSouth => 'South (Intense bright light all day)';
+
+  @override
+  String get dirEast => 'East (Mild, pleasant morning sun)';
+
+  @override
+  String get dirWest => 'West (Warm, intense afternoon sun)';
+
+  @override
+  String get distanceFromWindow => 'Distance from Window';
+
+  @override
+  String get distOnSill => 'Directly on Window Sill (0m)';
+
+  @override
+  String get dist1Meter => '1 Meter away from window';
+
+  @override
+  String get dist2Meters => '2 Meters away from window';
+
+  @override
+  String get dist3Meters => '3+ Meters away (Room interior)';
+
+  @override
+  String get curtainFilter => 'Sheer curtains filtering direct rays';
+
+  @override
+  String get estimatedLux => 'Estimated Light Intensity:';
+
+  @override
+  String get recommendedPlantsForSpot => 'Plants that thrive in this spot:';
+
+  @override
+  String get careCalendar => 'Seasonal Care Calendar';
+
+  @override
+  String get careCalendarDesc =>
+      'Seasonal guide for fertilizing, repotting, and dormancy care';
+
+  @override
+  String get springSeasonTitle => 'Spring (Growth Kickoff & Repotting)';
+
+  @override
+  String get summerSeasonTitle => 'Summer (Hydration & Heat Protection)';
+
+  @override
+  String get autumnSeasonTitle => 'Autumn (Transition & Pre-Dormancy)';
+
+  @override
+  String get winterSeasonTitle => 'Winter (Rest & Dormancy)';
+
+  @override
+  String get exportReport => 'Export Garden Report';
+
+  @override
+  String get reportTitle => 'My Garden Report - Nabti';
+
+  @override
+  String get reportSummary => 'Garden Summary & Upcoming Waterings';
+
+  @override
+  String get copyReport => 'Copy Report to Clipboard';
+
+  @override
+  String get reportCopied => 'Garden report copied to clipboard successfully!';
 }

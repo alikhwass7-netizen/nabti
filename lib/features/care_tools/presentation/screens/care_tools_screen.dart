@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
 import '../../../../core/widgets/app_card.dart';
 import '../../../../l10n/app_localizations.dart';
+import 'care_calendar_screen.dart';
+import 'light_guide_screen.dart';
+import 'plant_comparison_screen.dart';
 import 'plant_doctor_screen.dart';
 import 'plant_quiz_screen.dart';
+import 'soil_mix_screen.dart';
 import 'water_calculator_screen.dart';
 
 class CareToolsScreen extends StatelessWidget {
@@ -149,6 +153,88 @@ class CareToolsScreen extends StatelessWidget {
               );
             },
           ),
+          const SizedBox(height: 14),
+
+          // 4. Plant Comparison Card
+          _buildToolCard(
+            context: context,
+            title: l10n.plantComparison,
+            description: l10n.plantComparisonDesc,
+            icon: Icons.compare_arrows_rounded,
+            iconColor: const Color(0xFF9D4EDD),
+            backgroundColor: isDark
+                ? const Color(0xFF281E33)
+                : const Color(0xFFF6F0FA),
+            onTap: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute<void>(
+                  builder: (_) => const PlantComparisonScreen(),
+                ),
+              );
+            },
+          ),
+          const SizedBox(height: 14),
+
+          // 5. Soil Mix Calculator Card
+          _buildToolCard(
+            context: context,
+            title: l10n.soilMix,
+            description: l10n.soilMixDesc,
+            icon: Icons.layers_rounded,
+            iconColor: const Color(0xFF8B5E3C),
+            backgroundColor: isDark
+                ? const Color(0xFF2B221B)
+                : const Color(0xFFF9F3EE),
+            onTap: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute<void>(builder: (_) => const SoilMixScreen()),
+              );
+            },
+          ),
+          const SizedBox(height: 14),
+
+          // 6. Light & Lux Estimator Card
+          _buildToolCard(
+            context: context,
+            title: l10n.lightGuide,
+            description: l10n.lightGuideDesc,
+            icon: Icons.wb_sunny_rounded,
+            iconColor: const Color(0xFFF4A261),
+            backgroundColor: isDark
+                ? const Color(0xFF2D2316)
+                : const Color(0xFFFFF7ED),
+            onTap: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute<void>(
+                  builder: (_) => const LightGuideScreen(),
+                ),
+              );
+            },
+          ),
+          const SizedBox(height: 14),
+
+          // 7. Seasonal Care Calendar Card
+          _buildToolCard(
+            context: context,
+            title: l10n.careCalendar,
+            description: l10n.careCalendarDesc,
+            icon: Icons.calendar_month_rounded,
+            iconColor: const Color(0xFF38B000),
+            backgroundColor: isDark
+                ? const Color(0xFF1B2D1B)
+                : const Color(0xFFEEF9EE),
+            onTap: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute<void>(
+                  builder: (_) => const CareCalendarScreen(),
+                ),
+              );
+            },
+          ),
         ],
       ),
     );
@@ -164,33 +250,32 @@ class CareToolsScreen extends StatelessWidget {
     required VoidCallback onTap,
   }) {
     final theme = Theme.of(context);
-    final isDark = theme.brightness == Brightness.dark;
 
     return AppCard(
-      padding: const EdgeInsets.all(18),
       borderRadius: 18,
+      padding: const EdgeInsets.all(16),
       onTap: onTap,
       child: Row(
         children: [
           Container(
-            padding: const EdgeInsets.all(14),
+            width: 52,
+            height: 52,
             decoration: BoxDecoration(
               color: backgroundColor,
               borderRadius: BorderRadius.circular(14),
             ),
             child: Icon(icon, color: iconColor, size: 28),
           ),
-          const SizedBox(width: 16),
+          const SizedBox(width: 14),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
                   title,
-                  style: TextStyle(
+                  style: const TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w700,
-                    color: theme.colorScheme.onSurface,
                   ),
                 ),
                 const SizedBox(height: 4),
@@ -198,9 +283,11 @@ class CareToolsScreen extends StatelessWidget {
                   description,
                   style: TextStyle(
                     fontSize: 12,
+                    color: theme.colorScheme.onSurface.withValues(alpha: 0.65),
                     height: 1.35,
-                    color: isDark ? Colors.white60 : const Color(0xFF5B6E64),
                   ),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
                 ),
               ],
             ),
@@ -209,7 +296,7 @@ class CareToolsScreen extends StatelessWidget {
           Icon(
             Icons.arrow_forward_ios_rounded,
             size: 16,
-            color: theme.colorScheme.primary,
+            color: theme.colorScheme.onSurface.withValues(alpha: 0.3),
           ),
         ],
       ),
