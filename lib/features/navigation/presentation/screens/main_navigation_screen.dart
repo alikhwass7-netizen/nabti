@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/utils/date_helper.dart';
 import '../../../../l10n/app_localizations.dart';
+import '../../../care_tools/presentation/screens/care_tools_screen.dart';
 import '../../../my_garden/presentation/bloc/garden_bloc.dart';
 import '../../../my_garden/presentation/bloc/garden_state.dart';
 import '../../../my_garden/presentation/screens/my_garden_screen.dart';
@@ -38,6 +39,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
               });
             },
           ),
+          const CareToolsScreen(),
           const SettingsScreen(),
         ],
       ),
@@ -80,6 +82,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
                   ],
                 ),
                 child: BottomNavigationBar(
+                  type: BottomNavigationBarType.fixed,
                   currentIndex: _currentIndex,
                   onTap: (index) {
                     setState(() {
@@ -106,6 +109,11 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
                         child: const Icon(Icons.yard_rounded),
                       ),
                       label: l10n.myGarden,
+                    ),
+                    BottomNavigationBarItem(
+                      icon: const Icon(Icons.auto_awesome_outlined),
+                      activeIcon: const Icon(Icons.auto_awesome_rounded),
+                      label: l10n.careTools,
                     ),
                     BottomNavigationBarItem(
                       icon: const Icon(Icons.settings_outlined),

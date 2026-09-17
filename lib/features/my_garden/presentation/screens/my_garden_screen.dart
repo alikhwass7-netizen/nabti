@@ -133,6 +133,19 @@ class MyGardenScreen extends StatelessWidget {
                           ),
                         );
                       },
+                      onNoteChanged: (newNote) {
+                        context.read<GardenBloc>().add(
+                          AddToGardenEvent(
+                            gardenPlant.copyWith(customNote: newNote),
+                          ),
+                        );
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(
+                            content: Text(l10n.noteSaved),
+                            behavior: SnackBarBehavior.floating,
+                          ),
+                        );
+                      },
                     );
                   },
                 );

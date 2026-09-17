@@ -98,5 +98,52 @@
   "zeroPermissionsBadge": "Zero Sensitive Permissions",
   "retry": "Retry",
   "generalError": "An unexpected error occurred",
-  "scientificNameLabel": "Scientific Name"
+  "scientificNameLabel": "Scientific Name",
+  "careTools": "Smart Tools",
+  "plantDoctor": "Plant Doctor",
+  "plantDoctorDesc": "Instant diagnosis of plant symptoms with step-by-step care remedies",
+  "plantQuiz": "Ideal Plant Finder",
+  "plantQuizDesc": "Interactive quiz to discover the best plants for your home and lifestyle",
+  "waterCalculator": "Seasonal Water Calculator",
+  "waterCalculatorDesc": "Precise watering schedule adjusted by season and pot size",
+  "symptomsTitle": "Common Symptoms",
+  "diagnosisResult": "Diagnosis & Action Plan",
+  "possibleCauses": "Possible Causes",
+  "howToTreat": "Quick Treatment Steps",
+  "prevention": "Prevention Tips",
+  "searchSymptoms": "Search any symptom on your plant...",
+  "allParts": "All",
+  "leavesPart": "Leaves",
+  "stemsPart": "Stems",
+  "rootsSoilPart": "Roots & Soil",
+  "quizTitle": "Find Your Ideal Plant",
+  "quizSubtitle": "Answer 3 quick questions to get matched with perfect indoor plants",
+  "nextQuestion": "Next Question",
+  "viewResults": "View Matches",
+  "matchedPlants": "Your Matched Plants",
+  "retakeQuiz": "Retake Quiz",
+  "calcPotSize": "Pot Size",
+  "calcPotSmall": "Small (< 15 cm)",
+  "calcPotMedium": "Medium (15-25 cm)",
+  "calcPotLarge": "Large (> 25 cm)",
+  "calcSeason": "Current Season",
+  "calcSummer": "Summer (Hot & Dry)",
+  "calcWinter": "Winter (Cool & Dormant)",
+  "calcSpring": "Spring (Active Growth)",
+  "calcAutumn": "Autumn (Moderate)",
+  "calcEstimatedInterval": "Recommended Watering Interval:",
+  "calcSummaryWater": "This plant needs watering every {days} days under these conditions",
+  "@calcSummaryWater": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "plantNotes": "Care & Growth Log",
+  "addNotePlaceholder": "Log a milestone (e.g. repotted, fertilized, new leaf emerged)...",
+  "saveNote": "Save Note",
+  "noteSaved": "Note saved successfully",
+  "deleteNote": "Delete",
+  "noNotesYet": "No notes recorded for this plant yet"
 }

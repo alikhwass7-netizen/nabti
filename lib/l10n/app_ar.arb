@@ -98,5 +98,52 @@
   "zeroPermissionsBadge": "صفر أذونات حساسة (Zero Permissions)",
   "retry": "إعادة المحاولة",
   "generalError": "حدث خطأ غير متوقع",
-  "scientificNameLabel": "الاسم العلمي"
+  "scientificNameLabel": "الاسم العلمي",
+  "careTools": "الأدوات الذكية",
+  "plantDoctor": "طبيب النباتات",
+  "plantDoctorDesc": "تشخيص فوري للأعراض والأمراض مع خطة علاج خطوة بخطوة",
+  "plantQuiz": "مُطابق النبات المثالي",
+  "plantQuizDesc": "استبيان تفاعلي ذكي لاكتشاف أفضل النباتات لبيئة منزلك",
+  "waterCalculator": "حاسبة ري الفصول",
+  "waterCalculatorDesc": "حساب دقيق لجدول الري حسب فصول السنة وحجم الأصيص",
+  "symptomsTitle": "الأعراض الشائعة",
+  "diagnosisResult": "التشخيص والعلاج المقترح",
+  "possibleCauses": "الأسباب المحتملة",
+  "howToTreat": "خطوات العلاج السريع",
+  "prevention": "نصائح الوقاية",
+  "searchSymptoms": "ابحث عن أي عرض يظهر على نبتتك...",
+  "allParts": "الكل",
+  "leavesPart": "الأوراق",
+  "stemsPart": "السيقان",
+  "rootsSoilPart": "الجذور والتربة",
+  "quizTitle": "اكتشف نبتتك المثالية",
+  "quizSubtitle": "أجب عن 3 أسئلة سريعة لنرشح لك أنسب النباتات لمنزلك",
+  "nextQuestion": "السؤال التالي",
+  "viewResults": "عرض النتائج المتطابقة",
+  "matchedPlants": "النباتات المتوافقة معك تماماً",
+  "retakeQuiz": "إعادة الاختبار من جديد",
+  "calcPotSize": "حجم الأصيص (الوعاء)",
+  "calcPotSmall": "صغير (أقل من 15 سم)",
+  "calcPotMedium": "متوسط (15-25 سم)",
+  "calcPotLarge": "كبير (أكثر من 25 سم)",
+  "calcSeason": "فصل السنة الحالي",
+  "calcSummer": "الصيف (حرارة وجفاف)",
+  "calcWinter": "الشتاء (برودة وسكون)",
+  "calcSpring": "الربيع (نمو نشط)",
+  "calcAutumn": "الخريف (اعتدال)",
+  "calcEstimatedInterval": "الفاصل الزمني الموصى به للري:",
+  "calcSummaryWater": "تحتاج النبتة للري كل {days} أيام في هذه الظروف",
+  "@calcSummaryWater": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "plantNotes": "سجل الملاحظات والنمو",
+  "addNotePlaceholder": "سجل ملاحظة جديدة (مثل: تسميد، ظهور ورقة جديدة، نقل أصيص)...",
+  "saveNote": "حفظ الملاحظة",
+  "noteSaved": "تم حفظ الملاحظة بنجاح",
+  "deleteNote": "حذف",
+  "noNotesYet": "لا توجد ملاحظات مسجلة لهذه النبتة بعد"
 }

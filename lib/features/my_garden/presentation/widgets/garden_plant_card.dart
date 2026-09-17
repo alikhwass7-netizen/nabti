@@ -13,6 +13,7 @@ class GardenPlantCard extends StatelessWidget {
   final VoidCallback onTap;
   final VoidCallback onWaterNow;
   final VoidCallback onRemove;
+  final ValueChanged<String?>? onNoteChanged;
 
   const GardenPlantCard({
     super.key,
@@ -21,6 +22,7 @@ class GardenPlantCard extends StatelessWidget {
     required this.onTap,
     required this.onWaterNow,
     required this.onRemove,
+    this.onNoteChanged,
   });
 
   @override
@@ -176,6 +178,62 @@ class GardenPlantCard extends StatelessWidget {
               ),
             ),
           ),
+          const SizedBox(height: 12),
+
+          // Growth Note / Journal Section
+          GestureDetector(
+            onTap: () => _showNoteDialog(context, l10n, theme),
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+              decoration: BoxDecoration(
+                color: isDark
+                    ? const Color(0xFF1B2B22)
+                    : const Color(0xFFF0F7F3),
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(
+                  color: theme.colorScheme.primary.withValues(alpha: 0.12),
+                ),
+              ),
+              child: Row(
+                children: [
+                  Icon(
+                    Icons.edit_note_rounded,
+                    size: 18,
+                    color: theme.colorScheme.primary,
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      (gardenPlant.customNote != null &&
+                              gardenPlant.customNote!.trim().isNotEmpty)
+                          ? gardenPlant.customNote!
+                          : l10n.addNotePlaceholder,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 11,
+                        fontStyle:
+                            (gardenPlant.customNote != null &&
+                                gardenPlant.customNote!.trim().isNotEmpty)
+                            ? FontStyle.normal
+                            : FontStyle.italic,
+                        color:
+                            (gardenPlant.customNote != null &&
+                                gardenPlant.customNote!.trim().isNotEmpty)
+                            ? theme.colorScheme.onSurface
+                            : Colors.grey,
+                      ),
+                    ),
+                  ),
+                  Icon(
+                    Icons.chevron_right_rounded,
+                    size: 16,
+                    color: theme.colorScheme.primary.withValues(alpha: 0.5),
+                  ),
+                ],
+              ),
+            ),
+          ),
           const SizedBox(height: 14),
 
           // Bottom Bar: Last Watered Date + Quick "Water Now" button
@@ -214,6 +272,58 @@ class GardenPlantCard extends StatelessWidget {
                 onPressed: onWaterNow,
               ),
             ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _showNoteDialog(
+    BuildContext context,
+    AppLocalizations l10n,
+    ThemeData theme,
+  ) {
+    final controller = TextEditingController(
+      text: gardenPlant.customNote ?? '',
+    );
+
+    showDialog<void>(
+      context: context,
+      builder: (dialogCtx) => AlertDialog(
+        title: Row(
+          children: [
+            Icon(Icons.edit_note_rounded, color: theme.colorScheme.primary),
+            const SizedBox(width: 8),
+            Text(l10n.plantNotes),
+          ],
+        ),
+        content: TextField(
+          controller: controller,
+          maxLines: 4,
+          autofocus: true,
+          decoration: InputDecoration(
+            hintText: l10n.addNotePlaceholder,
+            border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
+          ),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () {
+              Navigator.pop(dialogCtx);
+              onNoteChanged?.call(null);
+            },
+            child: Text(
+              l10n.deleteNote,
+              style: const TextStyle(color: Colors.redAccent),
+            ),
+          ),
+          FilledButton(
+            onPressed: () {
+              final text = controller.text.trim();
+              Navigator.pop(dialogCtx);
+              onNoteChanged?.call(text.isEmpty ? null : text);
+            },
+            child: Text(l10n.saveNote),
           ),
         ],
       ),

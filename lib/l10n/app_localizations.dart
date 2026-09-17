@@ -439,6 +439,246 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'الاسم العلمي'**
   String get scientificNameLabel;
+
+  /// No description provided for @careTools.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأدوات الذكية'**
+  String get careTools;
+
+  /// No description provided for @plantDoctor.
+  ///
+  /// In ar, this message translates to:
+  /// **'طبيب النباتات'**
+  String get plantDoctor;
+
+  /// No description provided for @plantDoctorDesc.
+  ///
+  /// In ar, this message translates to:
+  /// **'تشخيص فوري للأعراض والأمراض مع خطة علاج خطوة بخطوة'**
+  String get plantDoctorDesc;
+
+  /// No description provided for @plantQuiz.
+  ///
+  /// In ar, this message translates to:
+  /// **'مُطابق النبات المثالي'**
+  String get plantQuiz;
+
+  /// No description provided for @plantQuizDesc.
+  ///
+  /// In ar, this message translates to:
+  /// **'استبيان تفاعلي ذكي لاكتشاف أفضل النباتات لبيئة منزلك'**
+  String get plantQuizDesc;
+
+  /// No description provided for @waterCalculator.
+  ///
+  /// In ar, this message translates to:
+  /// **'حاسبة ري الفصول'**
+  String get waterCalculator;
+
+  /// No description provided for @waterCalculatorDesc.
+  ///
+  /// In ar, this message translates to:
+  /// **'حساب دقيق لجدول الري حسب فصول السنة وحجم الأصيص'**
+  String get waterCalculatorDesc;
+
+  /// No description provided for @symptomsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأعراض الشائعة'**
+  String get symptomsTitle;
+
+  /// No description provided for @diagnosisResult.
+  ///
+  /// In ar, this message translates to:
+  /// **'التشخيص والعلاج المقترح'**
+  String get diagnosisResult;
+
+  /// No description provided for @possibleCauses.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأسباب المحتملة'**
+  String get possibleCauses;
+
+  /// No description provided for @howToTreat.
+  ///
+  /// In ar, this message translates to:
+  /// **'خطوات العلاج السريع'**
+  String get howToTreat;
+
+  /// No description provided for @prevention.
+  ///
+  /// In ar, this message translates to:
+  /// **'نصائح الوقاية'**
+  String get prevention;
+
+  /// No description provided for @searchSymptoms.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابحث عن أي عرض يظهر على نبتتك...'**
+  String get searchSymptoms;
+
+  /// No description provided for @allParts.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكل'**
+  String get allParts;
+
+  /// No description provided for @leavesPart.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأوراق'**
+  String get leavesPart;
+
+  /// No description provided for @stemsPart.
+  ///
+  /// In ar, this message translates to:
+  /// **'السيقان'**
+  String get stemsPart;
+
+  /// No description provided for @rootsSoilPart.
+  ///
+  /// In ar, this message translates to:
+  /// **'الجذور والتربة'**
+  String get rootsSoilPart;
+
+  /// No description provided for @quizTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'اكتشف نبتتك المثالية'**
+  String get quizTitle;
+
+  /// No description provided for @quizSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'أجب عن 3 أسئلة سريعة لنرشح لك أنسب النباتات لمنزلك'**
+  String get quizSubtitle;
+
+  /// No description provided for @nextQuestion.
+  ///
+  /// In ar, this message translates to:
+  /// **'السؤال التالي'**
+  String get nextQuestion;
+
+  /// No description provided for @viewResults.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض النتائج المتطابقة'**
+  String get viewResults;
+
+  /// No description provided for @matchedPlants.
+  ///
+  /// In ar, this message translates to:
+  /// **'النباتات المتوافقة معك تماماً'**
+  String get matchedPlants;
+
+  /// No description provided for @retakeQuiz.
+  ///
+  /// In ar, this message translates to:
+  /// **'إعادة الاختبار من جديد'**
+  String get retakeQuiz;
+
+  /// No description provided for @calcPotSize.
+  ///
+  /// In ar, this message translates to:
+  /// **'حجم الأصيص (الوعاء)'**
+  String get calcPotSize;
+
+  /// No description provided for @calcPotSmall.
+  ///
+  /// In ar, this message translates to:
+  /// **'صغير (أقل من 15 سم)'**
+  String get calcPotSmall;
+
+  /// No description provided for @calcPotMedium.
+  ///
+  /// In ar, this message translates to:
+  /// **'متوسط (15-25 سم)'**
+  String get calcPotMedium;
+
+  /// No description provided for @calcPotLarge.
+  ///
+  /// In ar, this message translates to:
+  /// **'كبير (أكثر من 25 سم)'**
+  String get calcPotLarge;
+
+  /// No description provided for @calcSeason.
+  ///
+  /// In ar, this message translates to:
+  /// **'فصل السنة الحالي'**
+  String get calcSeason;
+
+  /// No description provided for @calcSummer.
+  ///
+  /// In ar, this message translates to:
+  /// **'الصيف (حرارة وجفاف)'**
+  String get calcSummer;
+
+  /// No description provided for @calcWinter.
+  ///
+  /// In ar, this message translates to:
+  /// **'الشتاء (برودة وسكون)'**
+  String get calcWinter;
+
+  /// No description provided for @calcSpring.
+  ///
+  /// In ar, this message translates to:
+  /// **'الربيع (نمو نشط)'**
+  String get calcSpring;
+
+  /// No description provided for @calcAutumn.
+  ///
+  /// In ar, this message translates to:
+  /// **'الخريف (اعتدال)'**
+  String get calcAutumn;
+
+  /// No description provided for @calcEstimatedInterval.
+  ///
+  /// In ar, this message translates to:
+  /// **'الفاصل الزمني الموصى به للري:'**
+  String get calcEstimatedInterval;
+
+  /// No description provided for @calcSummaryWater.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحتاج النبتة للري كل {days} أيام في هذه الظروف'**
+  String calcSummaryWater(int days);
+
+  /// No description provided for @plantNotes.
+  ///
+  /// In ar, this message translates to:
+  /// **'سجل الملاحظات والنمو'**
+  String get plantNotes;
+
+  /// No description provided for @addNotePlaceholder.
+  ///
+  /// In ar, this message translates to:
+  /// **'سجل ملاحظة جديدة (مثل: تسميد، ظهور ورقة جديدة، نقل أصيص)...'**
+  String get addNotePlaceholder;
+
+  /// No description provided for @saveNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'حفظ الملاحظة'**
+  String get saveNote;
+
+  /// No description provided for @noteSaved.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم حفظ الملاحظة بنجاح'**
+  String get noteSaved;
+
+  /// No description provided for @deleteNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف'**
+  String get deleteNote;
+
+  /// No description provided for @noNotesYet.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد ملاحظات مسجلة لهذه النبتة بعد'**
+  String get noNotesYet;
 }
 
 class _AppLocalizationsDelegate

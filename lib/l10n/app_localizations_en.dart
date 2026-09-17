@@ -195,4 +195,131 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get scientificNameLabel => 'Scientific Name';
+
+  @override
+  String get careTools => 'Smart Tools';
+
+  @override
+  String get plantDoctor => 'Plant Doctor';
+
+  @override
+  String get plantDoctorDesc =>
+      'Instant diagnosis of plant symptoms with step-by-step care remedies';
+
+  @override
+  String get plantQuiz => 'Ideal Plant Finder';
+
+  @override
+  String get plantQuizDesc =>
+      'Interactive quiz to discover the best plants for your home and lifestyle';
+
+  @override
+  String get waterCalculator => 'Seasonal Water Calculator';
+
+  @override
+  String get waterCalculatorDesc =>
+      'Precise watering schedule adjusted by season and pot size';
+
+  @override
+  String get symptomsTitle => 'Common Symptoms';
+
+  @override
+  String get diagnosisResult => 'Diagnosis & Action Plan';
+
+  @override
+  String get possibleCauses => 'Possible Causes';
+
+  @override
+  String get howToTreat => 'Quick Treatment Steps';
+
+  @override
+  String get prevention => 'Prevention Tips';
+
+  @override
+  String get searchSymptoms => 'Search any symptom on your plant...';
+
+  @override
+  String get allParts => 'All';
+
+  @override
+  String get leavesPart => 'Leaves';
+
+  @override
+  String get stemsPart => 'Stems';
+
+  @override
+  String get rootsSoilPart => 'Roots & Soil';
+
+  @override
+  String get quizTitle => 'Find Your Ideal Plant';
+
+  @override
+  String get quizSubtitle =>
+      'Answer 3 quick questions to get matched with perfect indoor plants';
+
+  @override
+  String get nextQuestion => 'Next Question';
+
+  @override
+  String get viewResults => 'View Matches';
+
+  @override
+  String get matchedPlants => 'Your Matched Plants';
+
+  @override
+  String get retakeQuiz => 'Retake Quiz';
+
+  @override
+  String get calcPotSize => 'Pot Size';
+
+  @override
+  String get calcPotSmall => 'Small (< 15 cm)';
+
+  @override
+  String get calcPotMedium => 'Medium (15-25 cm)';
+
+  @override
+  String get calcPotLarge => 'Large (> 25 cm)';
+
+  @override
+  String get calcSeason => 'Current Season';
+
+  @override
+  String get calcSummer => 'Summer (Hot & Dry)';
+
+  @override
+  String get calcWinter => 'Winter (Cool & Dormant)';
+
+  @override
+  String get calcSpring => 'Spring (Active Growth)';
+
+  @override
+  String get calcAutumn => 'Autumn (Moderate)';
+
+  @override
+  String get calcEstimatedInterval => 'Recommended Watering Interval:';
+
+  @override
+  String calcSummaryWater(int days) {
+    return 'This plant needs watering every $days days under these conditions';
+  }
+
+  @override
+  String get plantNotes => 'Care & Growth Log';
+
+  @override
+  String get addNotePlaceholder =>
+      'Log a milestone (e.g. repotted, fertilized, new leaf emerged)...';
+
+  @override
+  String get saveNote => 'Save Note';
+
+  @override
+  String get noteSaved => 'Note saved successfully';
+
+  @override
+  String get deleteNote => 'Delete';
+
+  @override
+  String get noNotesYet => 'No notes recorded for this plant yet';
 }

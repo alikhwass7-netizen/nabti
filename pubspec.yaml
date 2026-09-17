@@ -1,7 +1,7 @@
 name: nabti
 description: "نبتي | Nabti - تطبيق دليل العناية بنباتات الظل والمنزل"
 publish_to: 'none'
-version: 1.0.5+5
+version: 1.0.6+6
 
 environment:
   sdk: ^3.11.4

@@ -194,4 +194,131 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get scientificNameLabel => 'الاسم العلمي';
+
+  @override
+  String get careTools => 'الأدوات الذكية';
+
+  @override
+  String get plantDoctor => 'طبيب النباتات';
+
+  @override
+  String get plantDoctorDesc =>
+      'تشخيص فوري للأعراض والأمراض مع خطة علاج خطوة بخطوة';
+
+  @override
+  String get plantQuiz => 'مُطابق النبات المثالي';
+
+  @override
+  String get plantQuizDesc =>
+      'استبيان تفاعلي ذكي لاكتشاف أفضل النباتات لبيئة منزلك';
+
+  @override
+  String get waterCalculator => 'حاسبة ري الفصول';
+
+  @override
+  String get waterCalculatorDesc =>
+      'حساب دقيق لجدول الري حسب فصول السنة وحجم الأصيص';
+
+  @override
+  String get symptomsTitle => 'الأعراض الشائعة';
+
+  @override
+  String get diagnosisResult => 'التشخيص والعلاج المقترح';
+
+  @override
+  String get possibleCauses => 'الأسباب المحتملة';
+
+  @override
+  String get howToTreat => 'خطوات العلاج السريع';
+
+  @override
+  String get prevention => 'نصائح الوقاية';
+
+  @override
+  String get searchSymptoms => 'ابحث عن أي عرض يظهر على نبتتك...';
+
+  @override
+  String get allParts => 'الكل';
+
+  @override
+  String get leavesPart => 'الأوراق';
+
+  @override
+  String get stemsPart => 'السيقان';
+
+  @override
+  String get rootsSoilPart => 'الجذور والتربة';
+
+  @override
+  String get quizTitle => 'اكتشف نبتتك المثالية';
+
+  @override
+  String get quizSubtitle =>
+      'أجب عن 3 أسئلة سريعة لنرشح لك أنسب النباتات لمنزلك';
+
+  @override
+  String get nextQuestion => 'السؤال التالي';
+
+  @override
+  String get viewResults => 'عرض النتائج المتطابقة';
+
+  @override
+  String get matchedPlants => 'النباتات المتوافقة معك تماماً';
+
+  @override
+  String get retakeQuiz => 'إعادة الاختبار من جديد';
+
+  @override
+  String get calcPotSize => 'حجم الأصيص (الوعاء)';
+
+  @override
+  String get calcPotSmall => 'صغير (أقل من 15 سم)';
+
+  @override
+  String get calcPotMedium => 'متوسط (15-25 سم)';
+
+  @override
+  String get calcPotLarge => 'كبير (أكثر من 25 سم)';
+
+  @override
+  String get calcSeason => 'فصل السنة الحالي';
+
+  @override
+  String get calcSummer => 'الصيف (حرارة وجفاف)';
+
+  @override
+  String get calcWinter => 'الشتاء (برودة وسكون)';
+
+  @override
+  String get calcSpring => 'الربيع (نمو نشط)';
+
+  @override
+  String get calcAutumn => 'الخريف (اعتدال)';
+
+  @override
+  String get calcEstimatedInterval => 'الفاصل الزمني الموصى به للري:';
+
+  @override
+  String calcSummaryWater(int days) {
+    return 'تحتاج النبتة للري كل $days أيام في هذه الظروف';
+  }
+
+  @override
+  String get plantNotes => 'سجل الملاحظات والنمو';
+
+  @override
+  String get addNotePlaceholder =>
+      'سجل ملاحظة جديدة (مثل: تسميد، ظهور ورقة جديدة، نقل أصيص)...';
+
+  @override
+  String get saveNote => 'حفظ الملاحظة';
+
+  @override
+  String get noteSaved => 'تم حفظ الملاحظة بنجاح';
+
+  @override
+  String get deleteNote => 'حذف';
+
+  @override
+  String get noNotesYet => 'لا توجد ملاحظات مسجلة لهذه النبتة بعد';
 }
