@@ -6,6 +6,7 @@ import '../../../../core/widgets/botanical_illustration.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../plant_catalog/domain/entities/plant_entity.dart';
 import '../../domain/entities/garden_plant_entity.dart';
+import 'plant_growth_journal_sheet.dart';
 
 class GardenPlantCard extends StatelessWidget {
   final GardenPlantEntity gardenPlant;
@@ -234,7 +235,59 @@ class GardenPlantCard extends StatelessWidget {
               ),
             ),
           ),
-          const SizedBox(height: 14),
+          const SizedBox(height: 10),
+
+          // Photo Growth Journal Button
+          InkWell(
+            borderRadius: BorderRadius.circular(10),
+            onTap: () => PlantGrowthJournalSheet.show(
+              context,
+              gardenPlant: gardenPlant,
+              plant: plant,
+            ),
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              decoration: BoxDecoration(
+                color: theme.colorScheme.primary.withValues(alpha: 0.08),
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(
+                  color: theme.colorScheme.primary.withValues(alpha: 0.2),
+                ),
+              ),
+              child: Row(
+                children: [
+                  Icon(
+                    Icons.photo_camera_rounded,
+                    size: 16,
+                    color: theme.colorScheme.primary,
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      gardenPlant.photoPaths.isNotEmpty
+                          ? (isArabic
+                                ? '${gardenPlant.photoPaths.length} صور في سجل النمو'
+                                : '${gardenPlant.photoPaths.length} growth photos recorded')
+                          : (isArabic
+                                ? 'سجل نمو النبتة (التقاط صور)'
+                                : 'Growth Photo Journal (Snap Photo)'),
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w600,
+                        color: theme.colorScheme.primary,
+                      ),
+                    ),
+                  ),
+                  Icon(
+                    Icons.add_a_photo_outlined,
+                    size: 16,
+                    color: theme.colorScheme.primary,
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
 
           // Bottom Bar: Last Watered Date + Quick "Water Now" button
           Row(

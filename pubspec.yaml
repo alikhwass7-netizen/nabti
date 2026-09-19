@@ -1,7 +1,7 @@
 name: nabti
 description: "نبتي | Nabti - تطبيق دليل العناية بنباتات الظل والمنزل"
 publish_to: 'none'
-version: 1.0.7+9
+version: 1.0.7+8
 
 environment:
   sdk: ^3.11.4
@@ -19,6 +19,9 @@ dependencies:
   hive_ce_flutter: ^2.3.4
   intl: ^0.20.2
   cached_network_image: ^3.4.1
+  camera: ^0.12.0+2
+  image_picker: ^1.2.3
+  flutter_local_notifications: ^22.3.1
 
 dev_dependencies:
   flutter_test:

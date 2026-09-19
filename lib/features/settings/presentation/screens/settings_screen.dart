@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import '../../../../core/services/notification_service.dart';
 import '../../../../core/widgets/app_card.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../bloc/settings_bloc.dart';
@@ -12,6 +13,8 @@ class SettingsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    final isArabic = Localizations.localeOf(context).languageCode == 'ar';
 
     return Scaffold(
       body: SafeArea(
@@ -108,6 +111,89 @@ class SettingsScreen extends StatelessWidget {
                             const ChangeThemeModeEvent(ThemeMode.dark),
                           );
                         },
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 24),
+
+                // 3. Care & Watering Reminders Section
+                _buildSectionHeader(
+                  context,
+                  isArabic
+                      ? 'تنبيهات العناية والري'
+                      : 'Care & Watering Reminders',
+                  Icons.notifications_active_outlined,
+                ),
+                const SizedBox(height: 8),
+                AppCard(
+                  padding: const EdgeInsets.all(16),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        isArabic
+                            ? 'إشعارات دورية لمواعيد ري وتفقد نباتاتك في الوقت المناسب.'
+                            : 'Periodic system reminders for watering and checking your plants on schedule.',
+                        style: theme.textTheme.bodySmall,
+                      ),
+                      const SizedBox(height: 14),
+                      SizedBox(
+                        width: double.infinity,
+                        child: OutlinedButton.icon(
+                          style: OutlinedButton.styleFrom(
+                            padding: const EdgeInsets.symmetric(vertical: 12),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(12),
+                            ),
+                          ),
+                          icon: const Icon(Icons.send_rounded, size: 18),
+                          label: Text(
+                            isArabic
+                                ? 'إرسال إشعار تذكير تجريبي الآن'
+                                : 'Send Test Care Notification',
+                          ),
+                          onPressed: () async {
+                            final granted = await NotificationService()
+                                .requestPermission();
+                            if (granted) {
+                              await NotificationService().showInstantNotification(
+                                id: 999,
+                                title: isArabic
+                                    ? 'نبتي 🌱 تذكير بالعناية'
+                                    : 'Nabti 🌱 Plant Care Reminder',
+                                body: isArabic
+                                    ? 'حان وقت تفقد رطوبة التربة وري نباتاتك المستحقة اليوم!'
+                                    : 'Time to check soil moisture and water your due plants today!',
+                              );
+                              if (context.mounted) {
+                                ScaffoldMessenger.of(context).showSnackBar(
+                                  SnackBar(
+                                    content: Text(
+                                      isArabic
+                                          ? 'تم إرسال إشعار التذكير بنجاح 🌱'
+                                          : 'Care reminder notification sent successfully! 🌱',
+                                    ),
+                                    behavior: SnackBarBehavior.floating,
+                                  ),
+                                );
+                              }
+                            } else {
+                              if (context.mounted) {
+                                ScaffoldMessenger.of(context).showSnackBar(
+                                  SnackBar(
+                                    content: Text(
+                                      isArabic
+                                          ? 'يرجى السماح بالإشعارات من إعدادات النظام'
+                                          : 'Please enable notifications in system settings',
+                                    ),
+                                    behavior: SnackBarBehavior.floating,
+                                  ),
+                                );
+                              }
+                            }
+                          },
+                        ),
                       ),
                     ],
                   ),

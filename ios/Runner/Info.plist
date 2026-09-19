@@ -66,7 +66,17 @@
 			<string>UIInterfaceOrientationLandscapeLeft</string>
 			<string>UIInterfaceOrientationLandscapeRight</string>
 		</array>
-
+		<key>UISupportedInterfaceOrientations~ipad</key>
+		<array>
+			<string>UIInterfaceOrientationPortrait</string>
+			<string>UIInterfaceOrientationPortraitUpsideDown</string>
+			<string>UIInterfaceOrientationLandscapeLeft</string>
+			<string>UIInterfaceOrientationLandscapeRight</string>
+		</array>
+		<key>NSCameraUsageDescription</key>
+		<string>تطبيق نبتي يحتاج إلى الكاميرا لقياس شدة الإضاءة المحيطة والتقاط صور لنمو النباتات. / Nabti uses the camera to measure ambient light for plants and capture growth photos.</string>
+		<key>NSPhotoLibraryUsageDescription</key>
+		<string>تطبيق نبتي يحتاج للوصول إلى الصور لاختيار صور لنباتاتك في الحديقة. / Nabti needs photo library access to select pictures for your garden plants.</string>
 		<key>UIStatusBarHidden</key>
 		<false/>
 	</dict>

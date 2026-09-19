@@ -112,69 +112,87 @@ class MyGardenScreen extends StatelessWidget {
                   );
                 }
 
+                final screenWidth = MediaQuery.sizeOf(context).width;
+                final isTablet = screenWidth > 600;
+
+                Widget buildCard(int index) {
+                  final gardenPlant = gardenPlants[index];
+                  final plant = plantLookup[gardenPlant.plantId];
+
+                  if (plant == null) {
+                    return const SizedBox.shrink();
+                  }
+
+                  return GardenPlantCard(
+                    gardenPlant: gardenPlant,
+                    plant: plant,
+                    onTap: () {
+                      Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => PlantDetailScreen(plant: plant),
+                        ),
+                      );
+                    },
+                    onWaterNow: () {
+                      context.read<GardenBloc>().add(
+                        WaterGardenPlantEvent(plant.id),
+                      );
+                      final plantName = isArabic ? plant.nameAr : plant.nameEn;
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        SnackBar(
+                          content: Text(l10n.wateringRecorded(plantName)),
+                          behavior: SnackBarBehavior.floating,
+                        ),
+                      );
+                    },
+                    onRemove: () {
+                      context.read<GardenBloc>().add(
+                        RemoveFromGardenEvent(plant.id),
+                      );
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        SnackBar(
+                          content: Text(l10n.plantRemovedSuccess),
+                          behavior: SnackBarBehavior.floating,
+                        ),
+                      );
+                    },
+                    onNoteChanged: (newNote) {
+                      context.read<GardenBloc>().add(
+                        AddToGardenEvent(
+                          gardenPlant.copyWith(customNote: newNote),
+                        ),
+                      );
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        SnackBar(
+                          content: Text(l10n.noteSaved),
+                          behavior: SnackBarBehavior.floating,
+                        ),
+                      );
+                    },
+                  );
+                }
+
+                if (isTablet) {
+                  return GridView.builder(
+                    padding: const EdgeInsets.fromLTRB(16, 12, 16, 32),
+                    physics: const BouncingScrollPhysics(),
+                    gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                      crossAxisCount: screenWidth > 950 ? 3 : 2,
+                      crossAxisSpacing: 14,
+                      mainAxisSpacing: 14,
+                      mainAxisExtent: 310,
+                    ),
+                    itemCount: gardenPlants.length,
+                    itemBuilder: (context, index) => buildCard(index),
+                  );
+                }
+
                 return ListView.separated(
                   padding: const EdgeInsets.fromLTRB(16, 12, 16, 32),
                   physics: const BouncingScrollPhysics(),
                   itemCount: gardenPlants.length,
                   separatorBuilder: (_, _) => const SizedBox(height: 12),
-                  itemBuilder: (context, index) {
-                    final gardenPlant = gardenPlants[index];
-                    final plant = plantLookup[gardenPlant.plantId];
-
-                    if (plant == null) {
-                      return const SizedBox.shrink();
-                    }
-
-                    return GardenPlantCard(
-                      gardenPlant: gardenPlant,
-                      plant: plant,
-                      onTap: () {
-                        Navigator.of(context).push(
-                          MaterialPageRoute<void>(
-                            builder: (_) => PlantDetailScreen(plant: plant),
-                          ),
-                        );
-                      },
-                      onWaterNow: () {
-                        context.read<GardenBloc>().add(
-                          WaterGardenPlantEvent(plant.id),
-                        );
-                        final plantName = isArabic
-                            ? plant.nameAr
-                            : plant.nameEn;
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(
-                            content: Text(l10n.wateringRecorded(plantName)),
-                            behavior: SnackBarBehavior.floating,
-                          ),
-                        );
-                      },
-                      onRemove: () {
-                        context.read<GardenBloc>().add(
-                          RemoveFromGardenEvent(plant.id),
-                        );
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(
-                            content: Text(l10n.plantRemovedSuccess),
-                            behavior: SnackBarBehavior.floating,
-                          ),
-                        );
-                      },
-                      onNoteChanged: (newNote) {
-                        context.read<GardenBloc>().add(
-                          AddToGardenEvent(
-                            gardenPlant.copyWith(customNote: newNote),
-                          ),
-                        );
-                        ScaffoldMessenger.of(context).showSnackBar(
-                          SnackBar(
-                            content: Text(l10n.noteSaved),
-                            behavior: SnackBarBehavior.floating,
-                          ),
-                        );
-                      },
-                    );
-                  },
+                  itemBuilder: (context, index) => buildCard(index),
                 );
               }
 

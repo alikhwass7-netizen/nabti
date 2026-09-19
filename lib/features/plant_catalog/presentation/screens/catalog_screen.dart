@@ -99,13 +99,20 @@ class CatalogScreen extends StatelessWidget {
                           );
                         }
 
+                        final screenWidth = MediaQuery.sizeOf(context).width;
+                        final crossAxisCount = screenWidth > 900
+                            ? 4
+                            : (screenWidth > 600 ? 3 : 2);
+
                         return GridView.builder(
                           padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
                           physics: const BouncingScrollPhysics(),
                           gridDelegate:
-                              const SliverGridDelegateWithFixedCrossAxisCount(
-                                crossAxisCount: 2,
-                                childAspectRatio: 0.72,
+                              SliverGridDelegateWithFixedCrossAxisCount(
+                                crossAxisCount: crossAxisCount,
+                                childAspectRatio: screenWidth > 600
+                                    ? 0.78
+                                    : 0.72,
                                 crossAxisSpacing: 12,
                                 mainAxisSpacing: 12,
                               ),

@@ -10,6 +10,7 @@ import '../../../care_tools/presentation/screens/plant_doctor_screen.dart';
 import '../../../care_tools/presentation/screens/plant_quiz_screen.dart';
 import '../../../care_tools/presentation/screens/soil_mix_screen.dart';
 import '../../../care_tools/presentation/screens/water_calculator_screen.dart';
+import '../../../care_tools/presentation/screens/camera_light_meter_screen.dart';
 import '../../../my_garden/presentation/bloc/garden_bloc.dart';
 import '../../../my_garden/presentation/bloc/garden_event.dart';
 import '../../../my_garden/presentation/bloc/garden_state.dart';
@@ -78,140 +79,152 @@ class HomeScreen extends StatelessWidget {
                     .take(6)
                     .toList();
 
-                return ListView(
-                  padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-                  children: [
-                    // Top App Header
-                    _buildHeader(theme, l10n, isDark),
-                    const SizedBox(height: 20),
+                return Align(
+                  alignment: Alignment.topCenter,
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 850),
+                    child: ListView(
+                      padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+                      children: [
+                        // Top App Header
+                        _buildHeader(theme, l10n, isDark),
+                        const SizedBox(height: 20),
 
-                    // Today's Garden Watering Status Card
-                    _buildGardenStatusCard(
-                      context,
-                      duePlants: duePlants,
-                      gardenCount: gardenPlants.length,
-                      l10n: l10n,
-                      isArabic: isArabic,
-                      theme: theme,
-                      isDark: isDark,
-                    ),
-                    const SizedBox(height: 22),
+                        // Today's Garden Watering Status Card
+                        _buildGardenStatusCard(
+                          context,
+                          duePlants: duePlants,
+                          gardenCount: gardenPlants.length,
+                          l10n: l10n,
+                          isArabic: isArabic,
+                          theme: theme,
+                          isDark: isDark,
+                        ),
+                        const SizedBox(height: 22),
 
-                    // Plant of the Day Hero Card
-                    if (plantOfTheDay != null) ...[
-                      _buildPlantOfTheDayCard(
-                        context,
-                        plant: plantOfTheDay,
-                        l10n: l10n,
-                        isArabic: isArabic,
-                        theme: theme,
-                        isDark: isDark,
-                      ),
-                      const SizedBox(height: 24),
-                    ],
+                        // Plant of the Day Hero Card
+                        if (plantOfTheDay != null) ...[
+                          _buildPlantOfTheDayCard(
+                            context,
+                            plant: plantOfTheDay,
+                            l10n: l10n,
+                            isArabic: isArabic,
+                            theme: theme,
+                            isDark: isDark,
+                          ),
+                          const SizedBox(height: 24),
+                        ],
 
-                    // Quick Care Tools
-                    Text(
-                      l10n.quickToolsTitle,
-                      style: const TextStyle(
-                        fontSize: 17,
-                        fontWeight: FontWeight.w800,
-                      ),
-                    ),
-                    const SizedBox(height: 12),
-                    _buildQuickToolsGrid(context, l10n, theme, isDark),
-                    const SizedBox(height: 24),
+                        // Quick Care Tools
+                        Text(
+                          l10n.quickToolsTitle,
+                          style: const TextStyle(
+                            fontSize: 17,
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        _buildCameraLightMeterBanner(context, isArabic, isDark),
+                        const SizedBox(height: 12),
+                        _buildQuickToolsGrid(context, l10n, theme, isDark),
+                        const SizedBox(height: 24),
 
-                    // Daily Care Tip Card
-                    _buildDailyTipCard(l10n, theme, isDark),
-                    const SizedBox(height: 24),
+                        // Daily Care Tip Card
+                        _buildDailyTipCard(l10n, theme, isDark),
+                        const SizedBox(height: 24),
 
-                    // Beginner Friendly Highlights
-                    if (beginnerPlants.isNotEmpty) ...[
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        children: [
-                          Text(
-                            l10n.beginnerFriendlyTitle,
-                            style: const TextStyle(
-                              fontSize: 16,
-                              fontWeight: FontWeight.w800,
+                        // Beginner Friendly Highlights
+                        if (beginnerPlants.isNotEmpty) ...[
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                            children: [
+                              Text(
+                                l10n.beginnerFriendlyTitle,
+                                style: const TextStyle(
+                                  fontSize: 16,
+                                  fontWeight: FontWeight.w800,
+                                ),
+                              ),
+                              if (onNavigateToTab != null)
+                                TextButton(
+                                  onPressed: () =>
+                                      onNavigateToTab!(1), // Go to catalog tab
+                                  child: Text(
+                                    isArabic ? 'عرض الكل' : 'View All',
+                                    style: const TextStyle(
+                                      fontWeight: FontWeight.w700,
+                                    ),
+                                  ),
+                                ),
+                            ],
+                          ),
+                          const SizedBox(height: 8),
+                          SizedBox(
+                            height: 170,
+                            child: ListView.separated(
+                              scrollDirection: Axis.horizontal,
+                              itemCount: beginnerPlants.length,
+                              separatorBuilder: (_, _) =>
+                                  const SizedBox(width: 12),
+                              itemBuilder: (context, index) {
+                                final plant = beginnerPlants[index];
+                                final name = isArabic
+                                    ? plant.nameAr
+                                    : plant.nameEn;
+
+                                return SizedBox(
+                                  width: 130,
+                                  child: AppCard(
+                                    padding: const EdgeInsets.all(12),
+                                    borderRadius: 16,
+                                    onTap: () {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute<void>(
+                                          builder: (_) =>
+                                              PlantDetailScreen(plant: plant),
+                                        ),
+                                      );
+                                    },
+                                    child: Column(
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.center,
+                                      children: [
+                                        BotanicalIllustration(
+                                          iconType: plant.iconType,
+                                          size: 48,
+                                        ),
+                                        const SizedBox(height: 8),
+                                        Text(
+                                          name,
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
+                                          textAlign: TextAlign.center,
+                                          style: const TextStyle(
+                                            fontSize: 13,
+                                            fontWeight: FontWeight.w700,
+                                          ),
+                                        ),
+                                        const SizedBox(height: 2),
+                                        Text(
+                                          '${plant.wateringIntervalDays} ${l10n.daysUnit}',
+                                          style: const TextStyle(
+                                            fontSize: 11,
+                                            color: Colors.grey,
+                                            fontWeight: FontWeight.w600,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                );
+                              },
                             ),
                           ),
-                          if (onNavigateToTab != null)
-                            TextButton(
-                              onPressed: () =>
-                                  onNavigateToTab!(1), // Go to catalog tab
-                              child: Text(
-                                isArabic ? 'عرض الكل' : 'View All',
-                                style: const TextStyle(
-                                  fontWeight: FontWeight.w700,
-                                ),
-                              ),
-                            ),
                         ],
-                      ),
-                      const SizedBox(height: 8),
-                      SizedBox(
-                        height: 170,
-                        child: ListView.separated(
-                          scrollDirection: Axis.horizontal,
-                          itemCount: beginnerPlants.length,
-                          separatorBuilder: (_, _) => const SizedBox(width: 12),
-                          itemBuilder: (context, index) {
-                            final plant = beginnerPlants[index];
-                            final name = isArabic ? plant.nameAr : plant.nameEn;
-
-                            return SizedBox(
-                              width: 130,
-                              child: AppCard(
-                                padding: const EdgeInsets.all(12),
-                                borderRadius: 16,
-                                onTap: () {
-                                  Navigator.push(
-                                    context,
-                                    MaterialPageRoute<void>(
-                                      builder: (_) =>
-                                          PlantDetailScreen(plant: plant),
-                                    ),
-                                  );
-                                },
-                                child: Column(
-                                  mainAxisAlignment: MainAxisAlignment.center,
-                                  children: [
-                                    BotanicalIllustration(
-                                      iconType: plant.iconType,
-                                      size: 48,
-                                    ),
-                                    const SizedBox(height: 8),
-                                    Text(
-                                      name,
-                                      maxLines: 1,
-                                      overflow: TextOverflow.ellipsis,
-                                      textAlign: TextAlign.center,
-                                      style: const TextStyle(
-                                        fontSize: 13,
-                                        fontWeight: FontWeight.w700,
-                                      ),
-                                    ),
-                                    const SizedBox(height: 2),
-                                    Text(
-                                      '${plant.wateringIntervalDays} ${l10n.daysUnit}',
-                                      style: const TextStyle(
-                                        fontSize: 11,
-                                        color: Colors.grey,
-                                        fontWeight: FontWeight.w600,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
-                            );
-                          },
-                        ),
-                      ),
-                    ],
-                  ],
+                      ],
+                    ),
+                  ),
                 );
               },
             );
@@ -625,6 +638,98 @@ class HomeScreen extends StatelessWidget {
                 ),
               ],
             ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildCameraLightMeterBanner(
+    BuildContext context,
+    bool isArabic,
+    bool isDark,
+  ) {
+    return AppCard(
+      padding: const EdgeInsets.all(16),
+      borderRadius: 18,
+      color: isDark ? const Color(0xFF2A2417) : const Color(0xFFFFF9E6),
+      borderColor: const Color(0xFFE9C46A).withValues(alpha: 0.4),
+      onTap: () {
+        Navigator.push(
+          context,
+          MaterialPageRoute<void>(
+            builder: (_) => const CameraLightMeterScreen(),
+          ),
+        );
+      },
+      child: Row(
+        children: [
+          Container(
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: const Color(0xFFF4A261).withValues(alpha: 0.18),
+              shape: BoxShape.circle,
+            ),
+            child: const Icon(
+              Icons.camera_enhance_rounded,
+              color: Color(0xFFE76F51),
+              size: 26,
+            ),
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Text(
+                      isArabic
+                          ? 'مقياس الإضاءة الحي'
+                          : 'Live Camera Light Meter',
+                      style: const TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                    const SizedBox(width: 6),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 6,
+                        vertical: 2,
+                      ),
+                      decoration: BoxDecoration(
+                        color: const Color(0xFFE76F51),
+                        borderRadius: BorderRadius.circular(6),
+                      ),
+                      child: Text(
+                        isArabic ? 'جديد' : 'NEW',
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 9,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  isArabic
+                      ? 'قس شدة الإضاءة المحيطة في غرفتك لاختيار المكان المثالي لنبتتك.'
+                      : 'Measure real-time ambient Lux with your camera to find the optimal spot.',
+                  style: TextStyle(
+                    fontSize: 12,
+                    color: isDark ? Colors.white70 : Colors.black87,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const Icon(
+            Icons.arrow_forward_ios_rounded,
+            size: 16,
+            color: Colors.grey,
           ),
         ],
       ),
