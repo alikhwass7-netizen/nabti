@@ -6,6 +6,7 @@ abstract class AppConstants {
   // Hive Box Names (High Performance Storage)
   static const String gardenBoxName = 'nabti_garden_box';
   static const String settingsBoxName = 'nabti_settings_box';
+  static const String customPlantsBoxName = 'nabti_custom_plants_box';
 
   // Settings Keys
   static const String keyLocale = 'pref_locale';

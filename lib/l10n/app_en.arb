@@ -196,5 +196,39 @@
   "reportTitle": "My Garden Report - Nabti",
   "reportSummary": "Garden Summary & Upcoming Waterings",
   "copyReport": "Copy Report to Clipboard",
-  "reportCopied": "Garden report copied to clipboard successfully!"
+  "reportCopied": "Garden report copied to clipboard successfully!",
+  "home": "Home",
+  "homeWelcome": "Welcome to Nabti",
+  "homeWelcomeSubtitle": "Your daily companion for flourishing houseplants",
+  "plantOfTheDay": "Plant of the Day",
+  "plantOfTheDaySubtitle": "Featured species & golden care tips",
+  "viewPlantDetails": "View Full Care Guide",
+  "gardenStatusCardTitle": "Today's Garden Status",
+  "plantsNeedingWaterToday": "Plants needing water today",
+  "allPlantsWatered": "All your plants are hydrated & happy!",
+  "quickToolsTitle": "Quick Care Tools",
+  "dailyTipTitle": "Daily Plant Care Tip",
+  "dailyTipText": "Always check the top 2-3 cm of soil with your finger before watering to prevent root rot.",
+  "beginnerFriendlyTitle": "Best for Beginners",
+  "waterAllDue": "Water Due Plants",
+  "allDueWateredSuccess": "All due plants marked as watered successfully!",
+  "addCustomPlant": "Add Custom Plant",
+  "customPlantName": "Plant Name",
+  "customPlantNameHint": "e.g., Living Room Monstera, Desk Pothos...",
+  "wateringDaysLabel": "Watering Cycle (Days)",
+  "everyDays": "Every {days} days",
+  "@everyDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "customPlantAddedSuccess": "Custom plant added to your garden!",
+  "selectPlantIcon": "Choose Plant Icon",
+  "selectLightRequirement": "Light Requirement",
+  "lightLow": "Low Light (Shade)",
+  "lightMedium": "Medium Indirect Light",
+  "lightBright": "Bright Light",
+  "saveCustomPlant": "Save to My Garden"
 }

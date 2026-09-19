@@ -196,5 +196,39 @@
   "reportTitle": "تقرير حديقتي - نبتي",
   "reportSummary": "ملخص الحديقة ومواعيد الري القادمة",
   "copyReport": "نسخ التقرير للحافظة",
-  "reportCopied": "تم نسخ التقرير بنجاح إلى الحافظة"
+  "reportCopied": "تم نسخ التقرير بنجاح إلى الحافظة",
+  "home": "الرئيسية",
+  "homeWelcome": "مرحباً بك في نبتي",
+  "homeWelcomeSubtitle": "دليلك الذكي واليومي لرعاية نباتاتك المنزلية",
+  "plantOfTheDay": "نبتة اليوم",
+  "plantOfTheDaySubtitle": "نبتة مميزة وإرشادات العناية الذهبية بها",
+  "viewPlantDetails": "عرض التفاصيل الكاملة",
+  "gardenStatusCardTitle": "متابعة ري الحديقة",
+  "plantsNeedingWaterToday": "نباتات بحاجة للري اليوم",
+  "allPlantsWatered": "جميع نباتاتك مروية وبصحة ممتازة!",
+  "quickToolsTitle": "أدوات العناية السريعة",
+  "dailyTipTitle": "نصيحة اليوم البستانية",
+  "dailyTipText": "افحص جفاف أعلى 2-3 سم من التربة بإصبعك قبل الري لتفادي تعفن الجذور.",
+  "beginnerFriendlyTitle": "نباتات موصى بها للمبتدئين",
+  "waterAllDue": "تسجيل ري المستحق",
+  "allDueWateredSuccess": "تم تسجيل ري جميع النباتات المستحقة بنجاح!",
+  "addCustomPlant": "إضافة نبتة خاصة",
+  "customPlantName": "اسم النبتة",
+  "customPlantNameHint": "مثال: مونستيرا الصالة، صبار المكتب...",
+  "wateringDaysLabel": "دورة الري بالأيام",
+  "everyDays": "كل {days} أيام",
+  "@everyDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "customPlantAddedSuccess": "تمت إضافة النبتة إلى حديقتك بنجاح!",
+  "selectPlantIcon": "اختر أيقونة النبتة",
+  "selectLightRequirement": "مستوى الإضاءة المطلوب",
+  "lightLow": "منخفضة (ظل)",
+  "lightMedium": "متوسطة غير مباشرة",
+  "lightBright": "ساطعة",
+  "saveCustomPlant": "حفظ النبتة في حديقتي"
 }

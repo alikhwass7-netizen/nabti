@@ -985,6 +985,168 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تم نسخ التقرير بنجاح إلى الحافظة'**
   String get reportCopied;
+
+  /// No description provided for @home.
+  ///
+  /// In ar, this message translates to:
+  /// **'الرئيسية'**
+  String get home;
+
+  /// No description provided for @homeWelcome.
+  ///
+  /// In ar, this message translates to:
+  /// **'مرحباً بك في نبتي'**
+  String get homeWelcome;
+
+  /// No description provided for @homeWelcomeSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'دليلك الذكي واليومي لرعاية نباتاتك المنزلية'**
+  String get homeWelcomeSubtitle;
+
+  /// No description provided for @plantOfTheDay.
+  ///
+  /// In ar, this message translates to:
+  /// **'نبتة اليوم'**
+  String get plantOfTheDay;
+
+  /// No description provided for @plantOfTheDaySubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'نبتة مميزة وإرشادات العناية الذهبية بها'**
+  String get plantOfTheDaySubtitle;
+
+  /// No description provided for @viewPlantDetails.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض التفاصيل الكاملة'**
+  String get viewPlantDetails;
+
+  /// No description provided for @gardenStatusCardTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'متابعة ري الحديقة'**
+  String get gardenStatusCardTitle;
+
+  /// No description provided for @plantsNeedingWaterToday.
+  ///
+  /// In ar, this message translates to:
+  /// **'نباتات بحاجة للري اليوم'**
+  String get plantsNeedingWaterToday;
+
+  /// No description provided for @allPlantsWatered.
+  ///
+  /// In ar, this message translates to:
+  /// **'جميع نباتاتك مروية وبصحة ممتازة!'**
+  String get allPlantsWatered;
+
+  /// No description provided for @quickToolsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'أدوات العناية السريعة'**
+  String get quickToolsTitle;
+
+  /// No description provided for @dailyTipTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'نصيحة اليوم البستانية'**
+  String get dailyTipTitle;
+
+  /// No description provided for @dailyTipText.
+  ///
+  /// In ar, this message translates to:
+  /// **'افحص جفاف أعلى 2-3 سم من التربة بإصبعك قبل الري لتفادي تعفن الجذور.'**
+  String get dailyTipText;
+
+  /// No description provided for @beginnerFriendlyTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'نباتات موصى بها للمبتدئين'**
+  String get beginnerFriendlyTitle;
+
+  /// No description provided for @waterAllDue.
+  ///
+  /// In ar, this message translates to:
+  /// **'تسجيل ري المستحق'**
+  String get waterAllDue;
+
+  /// No description provided for @allDueWateredSuccess.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم تسجيل ري جميع النباتات المستحقة بنجاح!'**
+  String get allDueWateredSuccess;
+
+  /// No description provided for @addCustomPlant.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافة نبتة خاصة'**
+  String get addCustomPlant;
+
+  /// No description provided for @customPlantName.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسم النبتة'**
+  String get customPlantName;
+
+  /// No description provided for @customPlantNameHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'مثال: مونستيرا الصالة، صبار المكتب...'**
+  String get customPlantNameHint;
+
+  /// No description provided for @wateringDaysLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'دورة الري بالأيام'**
+  String get wateringDaysLabel;
+
+  /// No description provided for @everyDays.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل {days} أيام'**
+  String everyDays(int days);
+
+  /// No description provided for @customPlantAddedSuccess.
+  ///
+  /// In ar, this message translates to:
+  /// **'تمت إضافة النبتة إلى حديقتك بنجاح!'**
+  String get customPlantAddedSuccess;
+
+  /// No description provided for @selectPlantIcon.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر أيقونة النبتة'**
+  String get selectPlantIcon;
+
+  /// No description provided for @selectLightRequirement.
+  ///
+  /// In ar, this message translates to:
+  /// **'مستوى الإضاءة المطلوب'**
+  String get selectLightRequirement;
+
+  /// No description provided for @lightLow.
+  ///
+  /// In ar, this message translates to:
+  /// **'منخفضة (ظل)'**
+  String get lightLow;
+
+  /// No description provided for @lightMedium.
+  ///
+  /// In ar, this message translates to:
+  /// **'متوسطة غير مباشرة'**
+  String get lightMedium;
+
+  /// No description provided for @lightBright.
+  ///
+  /// In ar, this message translates to:
+  /// **'ساطعة'**
+  String get lightBright;
+
+  /// No description provided for @saveCustomPlant.
+  ///
+  /// In ar, this message translates to:
+  /// **'حفظ النبتة في حديقتي'**
+  String get saveCustomPlant;
 }
 
 class _AppLocalizationsDelegate

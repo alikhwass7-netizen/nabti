@@ -18,8 +18,12 @@ class SettingsLocalDataSourceImpl implements SettingsLocalDataSource {
   @override
   Future<AppSettingsEntity> getSettings() async {
     try {
+      final deviceLang =
+          WidgetsBinding.instance.platformDispatcher.locale.languageCode;
+      final defaultLang = deviceLang == 'en' ? 'en' : 'ar';
       final localeCode =
-          settingsBox.get(AppConstants.keyLocale, defaultValue: 'ar') as String;
+          settingsBox.get(AppConstants.keyLocale, defaultValue: defaultLang)
+              as String;
       final themeModeStr =
           settingsBox.get(AppConstants.keyThemeMode, defaultValue: 'system')
               as String;

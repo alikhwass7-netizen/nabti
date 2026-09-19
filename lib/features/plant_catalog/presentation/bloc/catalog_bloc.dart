@@ -2,17 +2,20 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/errors/failures.dart';
 import '../../domain/entities/plant_entity.dart';
 import '../../domain/usecases/get_plants_usecase.dart';
+import '../../domain/usecases/save_custom_plant_usecase.dart';
 import 'catalog_event.dart';
 import 'catalog_state.dart';
 
 class CatalogBloc extends Bloc<CatalogEvent, CatalogState> {
   final GetPlantsUseCase getPlantsUseCase;
+  final SaveCustomPlantUseCase? saveCustomPlantUseCase;
 
-  CatalogBloc({required this.getPlantsUseCase})
+  CatalogBloc({required this.getPlantsUseCase, this.saveCustomPlantUseCase})
     : super(const CatalogInitialState()) {
     on<LoadCatalogEvent>(_onLoadCatalog);
     on<SearchQueryChangedEvent>(_onSearchQueryChanged);
     on<CategoryFilterChangedEvent>(_onCategoryFilterChanged);
+    on<AddCustomPlantEvent>(_onAddCustomPlant);
   }
 
   Future<void> _onLoadCatalog(
@@ -66,6 +69,27 @@ class CatalogBloc extends Bloc<CatalogEvent, CatalogState> {
         filteredPlants: filtered,
       ),
     );
+  }
+
+  Future<void> _onAddCustomPlant(
+    AddCustomPlantEvent event,
+    Emitter<CatalogState> emit,
+  ) async {
+    if (saveCustomPlantUseCase != null) {
+      await saveCustomPlantUseCase!(event.plant);
+    }
+    final currentState = state;
+    if (currentState is CatalogLoadedState) {
+      final updatedAll = [event.plant, ...currentState.allPlants];
+      final filtered = _applyFilters(
+        updatedAll,
+        category: currentState.selectedCategory,
+        query: currentState.searchQuery,
+      );
+      emit(
+        currentState.copyWith(allPlants: updatedAll, filteredPlants: filtered),
+      );
+    }
   }
 
   List<PlantEntity> _applyFilters(

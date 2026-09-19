@@ -14,6 +14,7 @@ import 'features/plant_catalog/data/repositories/plant_repository_impl.dart';
 import 'features/plant_catalog/domain/repositories/plant_repository.dart';
 import 'features/plant_catalog/domain/usecases/get_plant_by_id_usecase.dart';
 import 'features/plant_catalog/domain/usecases/get_plants_usecase.dart';
+import 'features/plant_catalog/domain/usecases/save_custom_plant_usecase.dart';
 import 'features/plant_catalog/presentation/bloc/catalog_bloc.dart';
 import 'features/settings/data/datasources/settings_local_data_source.dart';
 import 'features/settings/data/repositories/settings_repository_impl.dart';
@@ -32,6 +33,9 @@ Future<void> initDependencies() async {
   // 2. Open Persistent Boxes
   final gardenBox = await Hive.openBox<dynamic>(AppConstants.gardenBoxName);
   final settingsBox = await Hive.openBox<dynamic>(AppConstants.settingsBoxName);
+  final customPlantsBox = await Hive.openBox<dynamic>(
+    AppConstants.customPlantsBoxName,
+  );
 
   sl.registerLazySingleton<Box<dynamic>>(
     () => gardenBox,
@@ -41,11 +45,19 @@ Future<void> initDependencies() async {
     () => settingsBox,
     instanceName: AppConstants.settingsBoxName,
   );
+  sl.registerLazySingleton<Box<dynamic>>(
+    () => customPlantsBox,
+    instanceName: AppConstants.customPlantsBoxName,
+  );
 
   // ------------------------- Plant Catalog -------------------------
   // Data Sources
   sl.registerLazySingleton<PlantLocalDataSource>(
-    () => PlantLocalDataSourceImpl(),
+    () => PlantLocalDataSourceImpl(
+      customPlantsBox: sl<Box<dynamic>>(
+        instanceName: AppConstants.customPlantsBoxName,
+      ),
+    ),
   );
 
   // Repositories
@@ -56,9 +68,12 @@ Future<void> initDependencies() async {
   // Use Cases
   sl.registerLazySingleton(() => GetPlantsUseCase(sl()));
   sl.registerLazySingleton(() => GetPlantByIdUseCase(sl()));
+  sl.registerLazySingleton(() => SaveCustomPlantUseCase(sl()));
 
   // BLoC
-  sl.registerFactory(() => CatalogBloc(getPlantsUseCase: sl()));
+  sl.registerFactory(
+    () => CatalogBloc(getPlantsUseCase: sl(), saveCustomPlantUseCase: sl()),
+  );
 
   // ------------------------- My Garden (Hive CE) -------------------------
   // Data Sources

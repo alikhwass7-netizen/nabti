@@ -479,4 +479,91 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reportCopied => 'Garden report copied to clipboard successfully!';
+
+  @override
+  String get home => 'Home';
+
+  @override
+  String get homeWelcome => 'Welcome to Nabti';
+
+  @override
+  String get homeWelcomeSubtitle =>
+      'Your daily companion for flourishing houseplants';
+
+  @override
+  String get plantOfTheDay => 'Plant of the Day';
+
+  @override
+  String get plantOfTheDaySubtitle => 'Featured species & golden care tips';
+
+  @override
+  String get viewPlantDetails => 'View Full Care Guide';
+
+  @override
+  String get gardenStatusCardTitle => 'Today\'s Garden Status';
+
+  @override
+  String get plantsNeedingWaterToday => 'Plants needing water today';
+
+  @override
+  String get allPlantsWatered => 'All your plants are hydrated & happy!';
+
+  @override
+  String get quickToolsTitle => 'Quick Care Tools';
+
+  @override
+  String get dailyTipTitle => 'Daily Plant Care Tip';
+
+  @override
+  String get dailyTipText =>
+      'Always check the top 2-3 cm of soil with your finger before watering to prevent root rot.';
+
+  @override
+  String get beginnerFriendlyTitle => 'Best for Beginners';
+
+  @override
+  String get waterAllDue => 'Water Due Plants';
+
+  @override
+  String get allDueWateredSuccess =>
+      'All due plants marked as watered successfully!';
+
+  @override
+  String get addCustomPlant => 'Add Custom Plant';
+
+  @override
+  String get customPlantName => 'Plant Name';
+
+  @override
+  String get customPlantNameHint =>
+      'e.g., Living Room Monstera, Desk Pothos...';
+
+  @override
+  String get wateringDaysLabel => 'Watering Cycle (Days)';
+
+  @override
+  String everyDays(int days) {
+    return 'Every $days days';
+  }
+
+  @override
+  String get customPlantAddedSuccess => 'Custom plant added to your garden!';
+
+  @override
+  String get selectPlantIcon => 'Choose Plant Icon';
+
+  @override
+  String get selectLightRequirement => 'Light Requirement';
+
+  @override
+  String get lightLow => 'Low Light (Shade)';
+
+  @override
+  String get lightMedium => 'Medium Indirect Light';
+
+  @override
+  String get lightBright => 'Bright Light';
+
+  @override
+  String get saveCustomPlant => 'Save to My Garden';
 }

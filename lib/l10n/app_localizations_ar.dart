@@ -478,4 +478,90 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get reportCopied => 'تم نسخ التقرير بنجاح إلى الحافظة';
+
+  @override
+  String get home => 'الرئيسية';
+
+  @override
+  String get homeWelcome => 'مرحباً بك في نبتي';
+
+  @override
+  String get homeWelcomeSubtitle =>
+      'دليلك الذكي واليومي لرعاية نباتاتك المنزلية';
+
+  @override
+  String get plantOfTheDay => 'نبتة اليوم';
+
+  @override
+  String get plantOfTheDaySubtitle => 'نبتة مميزة وإرشادات العناية الذهبية بها';
+
+  @override
+  String get viewPlantDetails => 'عرض التفاصيل الكاملة';
+
+  @override
+  String get gardenStatusCardTitle => 'متابعة ري الحديقة';
+
+  @override
+  String get plantsNeedingWaterToday => 'نباتات بحاجة للري اليوم';
+
+  @override
+  String get allPlantsWatered => 'جميع نباتاتك مروية وبصحة ممتازة!';
+
+  @override
+  String get quickToolsTitle => 'أدوات العناية السريعة';
+
+  @override
+  String get dailyTipTitle => 'نصيحة اليوم البستانية';
+
+  @override
+  String get dailyTipText =>
+      'افحص جفاف أعلى 2-3 سم من التربة بإصبعك قبل الري لتفادي تعفن الجذور.';
+
+  @override
+  String get beginnerFriendlyTitle => 'نباتات موصى بها للمبتدئين';
+
+  @override
+  String get waterAllDue => 'تسجيل ري المستحق';
+
+  @override
+  String get allDueWateredSuccess =>
+      'تم تسجيل ري جميع النباتات المستحقة بنجاح!';
+
+  @override
+  String get addCustomPlant => 'إضافة نبتة خاصة';
+
+  @override
+  String get customPlantName => 'اسم النبتة';
+
+  @override
+  String get customPlantNameHint => 'مثال: مونستيرا الصالة، صبار المكتب...';
+
+  @override
+  String get wateringDaysLabel => 'دورة الري بالأيام';
+
+  @override
+  String everyDays(int days) {
+    return 'كل $days أيام';
+  }
+
+  @override
+  String get customPlantAddedSuccess => 'تمت إضافة النبتة إلى حديقتك بنجاح!';
+
+  @override
+  String get selectPlantIcon => 'اختر أيقونة النبتة';
+
+  @override
+  String get selectLightRequirement => 'مستوى الإضاءة المطلوب';
+
+  @override
+  String get lightLow => 'منخفضة (ظل)';
+
+  @override
+  String get lightMedium => 'متوسطة غير مباشرة';
+
+  @override
+  String get lightBright => 'ساطعة';
+
+  @override
+  String get saveCustomPlant => 'حفظ النبتة في حديقتي';
 }

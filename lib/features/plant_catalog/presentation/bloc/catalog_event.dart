@@ -1,4 +1,5 @@
 import 'package:equatable/equatable.dart';
+import '../../domain/entities/plant_entity.dart';
 
 abstract class CatalogEvent extends Equatable {
   const CatalogEvent();
@@ -25,4 +26,12 @@ class CategoryFilterChangedEvent extends CatalogEvent {
 
   @override
   List<Object?> get props => [category];
+}
+
+class AddCustomPlantEvent extends CatalogEvent {
+  final PlantEntity plant;
+  const AddCustomPlantEvent(this.plant);
+
+  @override
+  List<Object?> get props => [plant];
 }

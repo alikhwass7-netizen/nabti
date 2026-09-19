@@ -32,9 +32,14 @@ class NabtiApp extends StatelessWidget {
       ],
       child: BlocBuilder<SettingsBloc, SettingsState>(
         builder: (context, settingsState) {
+          final deviceLang =
+              WidgetsBinding.instance.platformDispatcher.locale.languageCode;
+          final defaultLocale = deviceLang == 'en'
+              ? const Locale('en')
+              : const Locale('ar');
           final locale = settingsState is SettingsLoadedState
               ? settingsState.locale
-              : const Locale('ar');
+              : defaultLocale;
           final themeMode = settingsState is SettingsLoadedState
               ? settingsState.themeMode
               : ThemeMode.system;

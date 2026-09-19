@@ -15,6 +15,7 @@ import '../bloc/garden_event.dart';
 import '../bloc/garden_state.dart';
 import '../../domain/entities/garden_plant_entity.dart';
 import '../widgets/garden_plant_card.dart';
+import '../widgets/add_custom_plant_dialog.dart';
 
 class MyGardenScreen extends StatelessWidget {
   final VoidCallback? onExploreCatalog;
@@ -27,10 +28,21 @@ class MyGardenScreen extends StatelessWidget {
     final isArabic = Localizations.localeOf(context).languageCode == 'ar';
 
     return Scaffold(
+      floatingActionButton: FloatingActionButton.extended(
+        heroTag: 'fab_add_custom_plant',
+        onPressed: () => AddCustomPlantDialog.show(context),
+        icon: const Icon(Icons.add_rounded),
+        label: Text(l10n.addCustomPlant),
+      ),
       appBar: AppBar(
         elevation: 0,
         backgroundColor: Colors.transparent,
         actions: [
+          IconButton(
+            icon: const Icon(Icons.add_circle_outline_rounded),
+            tooltip: l10n.addCustomPlant,
+            onPressed: () => AddCustomPlantDialog.show(context),
+          ),
           BlocBuilder<CatalogBloc, CatalogState>(
             builder: (context, catState) {
               final Map<String, PlantEntity> lookup = {};

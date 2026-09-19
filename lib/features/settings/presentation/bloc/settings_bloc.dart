@@ -29,12 +29,19 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
   ) async {
     final result = await getSettingsUseCase();
     result.fold(
-      (Failure failure) => emit(
-        const SettingsLoadedState(
-          locale: Locale('ar'),
-          themeMode: ThemeMode.system,
-        ),
-      ),
+      (Failure failure) {
+        final deviceLang =
+            WidgetsBinding.instance.platformDispatcher.locale.languageCode;
+        final defaultLocale = deviceLang == 'en'
+            ? const Locale('en')
+            : const Locale('ar');
+        emit(
+          SettingsLoadedState(
+            locale: defaultLocale,
+            themeMode: ThemeMode.system,
+          ),
+        );
+      },
       (AppSettingsEntity settings) => emit(
         SettingsLoadedState(
           locale: settings.locale,

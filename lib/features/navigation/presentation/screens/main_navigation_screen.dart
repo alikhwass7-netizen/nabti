@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/utils/date_helper.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../care_tools/presentation/screens/care_tools_screen.dart';
+import '../../../home/presentation/screens/home_screen.dart';
 import '../../../my_garden/presentation/bloc/garden_bloc.dart';
 import '../../../my_garden/presentation/bloc/garden_state.dart';
 import '../../../my_garden/presentation/screens/my_garden_screen.dart';
@@ -31,11 +32,18 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
       body: IndexedStack(
         index: _currentIndex,
         children: [
+          HomeScreen(
+            onNavigateToTab: (index) {
+              setState(() {
+                _currentIndex = index;
+              });
+            },
+          ),
           const CatalogScreen(),
           MyGardenScreen(
             onExploreCatalog: () {
               setState(() {
-                _currentIndex = 0;
+                _currentIndex = 1;
               });
             },
           ),
@@ -90,6 +98,11 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
                     });
                   },
                   items: [
+                    BottomNavigationBarItem(
+                      icon: const Icon(Icons.home_outlined),
+                      activeIcon: const Icon(Icons.home_rounded),
+                      label: l10n.home,
+                    ),
                     BottomNavigationBarItem(
                       icon: const Icon(Icons.spa_outlined),
                       activeIcon: const Icon(Icons.spa_rounded),
